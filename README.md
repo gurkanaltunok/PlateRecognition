@@ -23,7 +23,6 @@ Key capabilities:
 | Member | Role |
 |---|---|
 | **Oğuz Gürkan Altunok** | AI & Image Processing |
-| **Ali Can Altun** | Data Management & Algorithm |
 | **Özgür Evecen** | System Integration & Testing |
 
 ### Contributions
@@ -33,14 +32,7 @@ Key capabilities:
 - Blue EU indicator strip detection and cropping to prevent OCR confusion
 - Red plate detection via HSV color masking for rental vehicle plates
 - EasyOCR integration with multi-version image strategy (4 preprocessed variants per image)
-- HEIC/HEIF format support for iPhone photos
-
-**Ali Can Altun — Data Management & Algorithm**
-- Regex-based format validation for all KKTC and TR plate standards
-- OCR error correction (letter-to-digit and digit-to-letter mapping per position)
-- Unified variant generation system: handles KKTC's slashed-zero ambiguity (0/6/8) and OCR letter confusion (O/U) simultaneously using combinatorial substitution
-- Over-long OCR output recovery via 2-round character deletion algorithm
-- Vehicle database CRUD operations (register, edit, lookup)
+- HEIC/HEIF format support for iPhone
 
 **Özgür Evecen — System Integration & Testing**
 - Watchdog-based real-time folder monitoring
@@ -275,7 +267,6 @@ Bu proje, Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) araç plakalarını görüntü
 | Üye | Görev |
 |---|---|
 | **Oğuz Gürkan Altunok** | Yapay Zeka ve Görüntü İşleme |
-| **Ali Can Altun** | Veri Yönetimi ve Algoritma |
 | **Özgür Evecen** | Sistem Entegrasyonu ve Test |
 
 ### Kurulum
